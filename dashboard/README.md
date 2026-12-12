@@ -17,6 +17,28 @@ A multi-page, interactive people-analytics dashboard built for the **DataDNA Dec
 - **Working interactions** — scope toggles, chart drill-downs, a site absence modal, a reorderable/persistable priorities board, and CSV / Markdown exports.
 - **Methodology transparency** — every headline number maps to a documented measure (turnover without a leaver flag, median pay gap at a month-end snapshot, eNPS, median time-to-fill) with the synthetic-data footer on every page.
 
+## Screenshots
+
+| Executive Overview | The Reset |
+|---|---|
+| ![Executive Overview](screenshots/overview.png) | ![The Reset](screenshots/reset.png) |
+
+| People Loss | Recruitment |
+|---|---|
+| ![People Loss](screenshots/retention.png) | ![Recruitment](screenshots/recruitment.png) |
+
+| Absence | Pay & Equity |
+|---|---|
+| ![Absence](screenshots/absence.png) | ![Pay & Equity](screenshots/pay.png) |
+
+| Engagement | 2027 People Plan |
+|---|---|
+| ![Engagement](screenshots/engagement.png) | ![2027 People Plan](screenshots/plan.png) |
+
+| Methodology | |
+|---|---|
+| ![Methodology](screenshots/method.png) | |
+
 ## Pages
 
 | Route | Page | Highlights |
